@@ -2,19 +2,19 @@ module github.com/upbound/function-msgraph
 
 go 1.26.10
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/Azure/azure-sdk-for-go/sdk/azidentity v1.15.0
 	github.com/alecthomas/kong v1.17.0
 	github.com/crossplane/function-sdk-go v0.7.1
 	github.com/google/go-cmp v0.7.0
-	github.com/microsoft/kiota-abstractions-go v1.12.2
+	github.com/microsoft/kiota-abstractions-go v1.12.4
 	github.com/microsoft/kiota-authentication-azure-go v1.3.1
-	github.com/microsoftgraph/msgraph-sdk-go v1.107.0
+	github.com/microsoftgraph/msgraph-sdk-go v1.108.0
 	google.golang.org/protobuf v1.36.12
-	k8s.io/apimachinery v0.37.2
-	k8s.io/utils v0.0.0-20261023123148-ca04ba58ecab
+	k8s.io/apimachinery v0.37.4
+	k8s.io/utils v0.0.0-20261209134722-0fdc4ec4e9cd
 	sigs.k8s.io/controller-tools v0.23.0
 )
 
@@ -90,9 +90,9 @@ require (
 	go.uber.org/zap v1.28.0 // indirect
 	go.yaml.in/yaml/v2 v2.4.4 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/mod v0.42.0 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/oauth2 v0.36.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
